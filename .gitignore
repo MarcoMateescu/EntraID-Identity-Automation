@@ -1,0 +1,9 @@
+# PowerShell ignore rules
+.history.le
+*.log
+*.xml
+*.temp
+# Local settings
+.vscode/
+# Exclude credentials/session files
+*.ps1xml
